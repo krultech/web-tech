@@ -1,0 +1,778 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-01"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "pl"
+        }
+      ],
+      "destination": "/pl/projects/solid-ptfe-reactors.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-01"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "de"
+        }
+      ],
+      "destination": "/de/projects/solid-ptfe-reactors.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-01"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ru"
+        }
+      ],
+      "destination": "/ru/projects/solid-ptfe-reactors.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-01"
+        }
+      ],
+      "destination": "/en/projects/solid-ptfe-reactors.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-02"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "pl"
+        }
+      ],
+      "destination": "/pl/projects/chitosan-production.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-02"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "de"
+        }
+      ],
+      "destination": "/de/projects/chitosan-production.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-02"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ru"
+        }
+      ],
+      "destination": "/ru/projects/chitosan-production.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-02"
+        }
+      ],
+      "destination": "/en/projects/chitosan-production.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-03"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "pl"
+        }
+      ],
+      "destination": "/pl/projects/ptfe-corrosion-protection.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-03"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "de"
+        }
+      ],
+      "destination": "/de/projects/ptfe-corrosion-protection.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-03"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ru"
+        }
+      ],
+      "destination": "/ru/projects/ptfe-corrosion-protection.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-03"
+        }
+      ],
+      "destination": "/en/projects/ptfe-corrosion-protection.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-04"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "pl"
+        }
+      ],
+      "destination": "/pl/projects/cold-separation.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-04"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "de"
+        }
+      ],
+      "destination": "/de/projects/cold-separation.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-04"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ru"
+        }
+      ],
+      "destination": "/ru/projects/cold-separation.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-04"
+        }
+      ],
+      "destination": "/en/projects/cold-separation.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "pl"
+        }
+      ],
+      "destination": "/pl/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "de"
+        }
+      ],
+      "destination": "/de/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ru"
+        }
+      ],
+      "destination": "/ru/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "en"
+        }
+      ],
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "cs"
+        }
+      ],
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "uk"
+        }
+      ],
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-01"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "pl"
+        }
+      ],
+      "destination": "/pl/projects/solid-ptfe-reactors.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-01"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "de"
+        }
+      ],
+      "destination": "/de/projects/solid-ptfe-reactors.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-01"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ru"
+        }
+      ],
+      "destination": "/ru/projects/solid-ptfe-reactors.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-01"
+        }
+      ],
+      "destination": "/en/projects/solid-ptfe-reactors.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-02"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "pl"
+        }
+      ],
+      "destination": "/pl/projects/chitosan-production.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-02"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "de"
+        }
+      ],
+      "destination": "/de/projects/chitosan-production.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-02"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ru"
+        }
+      ],
+      "destination": "/ru/projects/chitosan-production.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-02"
+        }
+      ],
+      "destination": "/en/projects/chitosan-production.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-03"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "pl"
+        }
+      ],
+      "destination": "/pl/projects/ptfe-corrosion-protection.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-03"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "de"
+        }
+      ],
+      "destination": "/de/projects/ptfe-corrosion-protection.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-03"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ru"
+        }
+      ],
+      "destination": "/ru/projects/ptfe-corrosion-protection.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-03"
+        }
+      ],
+      "destination": "/en/projects/ptfe-corrosion-protection.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-04"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "pl"
+        }
+      ],
+      "destination": "/pl/projects/cold-separation.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-04"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "de"
+        }
+      ],
+      "destination": "/de/projects/cold-separation.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-04"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ru"
+        }
+      ],
+      "destination": "/ru/projects/cold-separation.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "project",
+          "value": "project-04"
+        }
+      ],
+      "destination": "/en/projects/cold-separation.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "pl"
+        }
+      ],
+      "destination": "/pl/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "de"
+        }
+      ],
+      "destination": "/de/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ru"
+        }
+      ],
+      "destination": "/ru/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "en"
+        }
+      ],
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "cs"
+        }
+      ],
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "uk"
+        }
+      ],
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/reactor-builder.html",
+      "destination": "/en/#builder",
+      "permanent": true
+    },
+    {
+      "source": "/projects/project-01.html",
+      "destination": "/en/projects/solid-ptfe-reactors.html",
+      "permanent": true
+    },
+    {
+      "source": "/projects/project-02.html",
+      "destination": "/en/projects/chitosan-production.html",
+      "permanent": true
+    },
+    {
+      "source": "/projects/project-03.html",
+      "destination": "/en/projects/ptfe-corrosion-protection.html",
+      "permanent": true
+    },
+    {
+      "source": "/projects/project-04.html",
+      "destination": "/en/projects/cold-separation.html",
+      "permanent": true
+    },
+    {
+      "source": "/nl/reactor-builder.html",
+      "destination": "/#builder",
+      "permanent": true
+    },
+    {
+      "source": "/nl/projects/project-01.html",
+      "destination": "/projecten/ptfe-reactoren-broomproductie.html",
+      "permanent": true
+    },
+    {
+      "source": "/nl/projects/project-02.html",
+      "destination": "/projecten/chitosan-uit-schaaldieren.html",
+      "permanent": true
+    },
+    {
+      "source": "/nl/projects/project-03.html",
+      "destination": "/projecten/corrosiebescherming-ptfe.html",
+      "permanent": true
+    },
+    {
+      "source": "/nl/projects/project-04.html",
+      "destination": "/projecten/koude-scheiding.html",
+      "permanent": true
+    },
+    {
+      "source": "/fr/reactor-builder.html",
+      "destination": "/fr/#builder",
+      "permanent": true
+    },
+    {
+      "source": "/fr/projects/project-01.html",
+      "destination": "/fr/projects/solid-ptfe-reactors.html",
+      "permanent": true
+    },
+    {
+      "source": "/fr/projects/project-02.html",
+      "destination": "/fr/projects/chitosan-production.html",
+      "permanent": true
+    },
+    {
+      "source": "/fr/projects/project-03.html",
+      "destination": "/fr/projects/ptfe-corrosion-protection.html",
+      "permanent": true
+    },
+    {
+      "source": "/fr/projects/project-04.html",
+      "destination": "/fr/projects/cold-separation.html",
+      "permanent": true
+    },
+    {
+      "source": "/pl/reactor-builder.html",
+      "destination": "/pl/#builder",
+      "permanent": true
+    },
+    {
+      "source": "/pl/projects/project-01.html",
+      "destination": "/pl/projects/solid-ptfe-reactors.html",
+      "permanent": true
+    },
+    {
+      "source": "/pl/projects/project-02.html",
+      "destination": "/pl/projects/chitosan-production.html",
+      "permanent": true
+    },
+    {
+      "source": "/pl/projects/project-03.html",
+      "destination": "/pl/projects/ptfe-corrosion-protection.html",
+      "permanent": true
+    },
+    {
+      "source": "/pl/projects/project-04.html",
+      "destination": "/pl/projects/cold-separation.html",
+      "permanent": true
+    },
+    {
+      "source": "/nl",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/articles/:part*",
+      "destination": "/articles/:part*",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/shared/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}
